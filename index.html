@@ -1,0 +1,1297 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ZYGO 2026 - Kenali Dirimu. Temukan Orangmu.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#acedff",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#006172",
+                        "on-surface": "#1c1c13",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#57dffe",
+                        "surface-container": "#f2eede",
+                        "inverse-on-surface": "#f5f1e1",
+                        "primary-fixed-dim": "#d0bcff",
+                        "background": "#fdf9e9",
+                        "surface-bright": "#fdf9e9",
+                        "tertiary-fixed": "#ffd9e4",
+                        "inverse-primary": "#d0bcff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface": "#fdf9e9",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e6e3d3",
+                        "surface-container-high": "#ece8d9",
+                        "on-tertiary-fixed": "#3e0022",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#b10e6b",
+                        "on-primary-fixed": "#23005c",
+                        "on-background": "#1c1c13",
+                        "inverse-surface": "#323126",
+                        "primary-container": "#8455ef",
+                        "surface-tint": "#6d3bd7",
+                        "outline-variant": "#cbc3d7",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "outline": "#7b7486",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary-fixed": "#001f26",
+                        "surface-dim": "#dedacb",
+                        "on-tertiary-container": "#fffbff",
+                        "on-primary-fixed-variant": "#5516be",
+                        "tertiary-fixed-dim": "#ffb0cd",
+                        "primary": "#6b38d4",
+                        "tertiary-container": "#d23284",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#8c0053",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-low": "#f8f4e4",
+                        "secondary": "#00687a",
+                        "surface-variant": "#e6e3d3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "40px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin": "24px",
+                        "xxl": "64px",
+                        "gutter": "20px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .glow-button {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+        }
+        .animated-bg {
+            background: radial-gradient(circle at 10% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 40%),
+                        radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.05) 0%, transparent 50%);
+        }
+        .floating-blob {
+            filter: blur(80px);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden animated-bg min-h-screen">
+<!-- Floating Background Blobs -->
+<div class="fixed top-[-10%] left-[-5%] w-[40vw] h-[40vw] bg-violet-300/30 rounded-full floating-blob"></div>
+<div class="fixed bottom-[-10%] right-[-5%] w-[50vw] h-[50vw] bg-pink-300/20 rounded-full floating-blob"></div>
+<div class="fixed top-[40%] right-[10%] w-[30vw] h-[30vw] bg-secondary-fixed/30 rounded-full floating-blob"></div>
+<!-- Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl border-b border-white/20 shadow-[0_8px_32px_0_rgba(139,92,246,0.1)] flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-pink-500 font-headline-md">ZYGO</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-headline-md text-sm font-semibold tracking-tight text-violet-600 border-b-2 border-violet-500 pb-1" href="#">Beranda</a>
+<a class="font-headline-md text-sm font-semibold tracking-tight text-slate-600 hover:text-violet-500 transition-all duration-300" href="#">Jelajahi</a>
+<a class="font-headline-md text-sm font-semibold tracking-tight text-slate-600 hover:text-violet-500 transition-all duration-300" href="#">Tes MBTI</a>
+<a class="font-headline-md text-sm font-semibold tracking-tight text-slate-600 hover:text-violet-500 transition-all duration-300" href="#">Komunitas</a>
+<a class="font-headline-md text-sm font-semibold tracking-tight text-slate-600 hover:text-violet-500 transition-all duration-300" href="#">Event</a>
+<a class="font-headline-md text-sm font-semibold tracking-tight text-slate-600 hover:text-violet-500 transition-all duration-300" href="#">Konser</a>
+<a class="font-headline-md text-sm font-semibold tracking-tight text-slate-600 hover:text-violet-500 transition-all duration-300" href="#">Tentang</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-tertiary text-on-primary px-6 py-2 rounded-full font-label-md glow-button hover:scale-105 active:scale-95 transition-all">
+            Gabung Gratis
+        </button>
+</nav>
+<!-- Hero Section -->
+<section class="pt-32 pb-20 px-8 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-8">
+<div class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md tracking-wider uppercase text-xs">
+                ✨ Generasi Baru Koneksi Sosial
+            </div>
+<h1 class="font-headline-xl text-headline-xl text-on-background leading-[1.1]">
+                Kenali Dirimu.<br>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Temukan Orangmu.</span>
+</h1>
+<p class="text-on-surface-variant text-body-lg max-w-lg font-body-lg">
+                Temukan komunitas yang benar-benar memahami Anda lewat algoritma kepribadian MBTI yang dipersonalisasi. Mulai perjalanan sosial paling autentik hari ini.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-headline-md text-lg shadow-lg shadow-primary/20 hover:translate-y-[-2px] transition-transform">
+                    Mulai Tes Gratis
+                </button>
+<button class="bg-white/50 backdrop-blur-md border border-outline-variant text-primary px-8 py-4 rounded-full font-headline-md text-lg hover:bg-white/80 transition-all">
+                    Jelajahi Komunitas
+                </button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-secondary/20 blur-3xl rounded-full"></div>
+<img alt="Happy diverse youth" class="relative z-10 w-full rounded-xl shadow-2xl" data-alt="A group of diverse and stylish Gen Z friends laughing and hanging out in a bright, modern cafe with soft natural light. The setting is high-end and minimalist, featuring soft pastel accents of violet and pink. The mood is joyful, inclusive, and technologically integrated, reflecting a premium lifestyle aesthetic with vibrant but sophisticated colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClJjRbknl5lVB3YHt5gl953ava-oEggFhhbPSb0rbcPPO7NUyeZycnAxVMeojR-hMYe9XxE-K6ww3gy8HIPVABdGOVZGBKmkPhyAQHWQv3TP59JQ4-zrWUF2enSJ3RTd0RhtvZXmzvj3FrLOQAdY86k3Kl0ttCREQrzMcuA8t5FilybH7Agq9QKxKFNXtE6-32cyqJKGnjXJ-4zFWpsJ2L1INGDgDsZa1Htgwwx2FZHjEHzwifImd9xhPWtTz53jbApWKV8RJ0SJs">
+</div>
+</section>
+<!-- Fitur Utama Section -->
+<section class="py-20 px-8 max-w-7xl mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg">Fitur Premium untuk ZYGOers</h2>
+<p class="text-on-surface-variant font-body-md">Semua yang Anda butuhkan untuk membangun lingkaran sosial yang bermakna.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="glass-card p-8 rounded-lg hover:scale-[1.02] transition-all group">
+<div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-2xl mb-6 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<h3 class="font-headline-md text-xl mb-3">Cari Hobi</h3>
+<p class="text-on-surface-variant font-body-md">Temukan minat baru dan orang-orang yang memiliki semangat yang sama dengan Anda.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass-card p-8 rounded-lg hover:scale-[1.02] transition-all group border-primary/20 bg-primary-fixed/10">
+<div class="w-12 h-12 bg-primary-container flex items-center justify-center rounded-2xl mb-6 text-on-primary-container">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h3 class="font-headline-md text-xl mb-3">Tes MBTI Modern</h3>
+<p class="text-on-surface-variant font-body-md">Analisis kepribadian mendalam dengan algoritma AI terbaru tahun 2026.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass-card p-8 rounded-lg hover:scale-[1.02] transition-all group">
+<div class="w-12 h-12 bg-tertiary-fixed flex items-center justify-center rounded-2xl mb-6 text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<h3 class="font-headline-md text-xl mb-3">Chatting Group</h3>
+<p class="text-on-surface-variant font-body-md">Obrolan instan dengan fitur moderasi pintar untuk lingkungan yang aman.</p>
+</div>
+<!-- Card 4 -->
+<div class="glass-card p-8 rounded-lg hover:scale-[1.02] transition-all group">
+<div class="w-12 h-12 bg-green-100 flex items-center justify-center rounded-2xl mb-6 text-green-700">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<h3 class="font-headline-md text-xl mb-3">Komunitas Nyata</h3>
+<p class="text-on-surface-variant font-body-md">Pindah dari obrolan online ke pertemuan dunia nyata yang terorganisir.</p>
+</div>
+<!-- Card 5 -->
+<div class="glass-card p-8 rounded-lg hover:scale-[1.02] transition-all group">
+<div class="w-12 h-12 bg-orange-100 flex items-center justify-center rounded-2xl mb-6 text-orange-700">
+<span class="material-symbols-outlined">volunteer_activism</span>
+</div>
+<h3 class="font-headline-md text-xl mb-3">Volunteer Sosial</h3>
+<p class="text-on-surface-variant font-body-md">Berikan dampak positif bersama teman baru dalam misi sosial global.</p>
+</div>
+<!-- Card 6 -->
+<div class="glass-card p-8 rounded-lg hover:scale-[1.02] transition-all group">
+<div class="w-12 h-12 bg-pink-100 flex items-center justify-center rounded-2xl mb-6 text-pink-700">
+<span class="material-symbols-outlined">confirmation_number</span>
+</div>
+<h3 class="font-headline-md text-xl mb-3">Info Konser</h3>
+<p class="text-on-surface-variant font-body-md">Jangan pernah ketinggalan konser favorit. Cari teman nonton di sini!</p>
+</div>
+</div>
+</section>
+<!-- MBTI Section -->
+<section class="py-20 bg-primary/5">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Temukan Tipe Kepribadianmu</h2>
+<p class="text-on-surface-variant font-body-md max-w-2xl mx-auto">Kami mengelompokkan 16 tipe kepribadian ke dalam 6 arketipe utama yang mudah dipahami untuk memulai koneksi Anda.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+<!-- Explorer -->
+<div class="bg-white p-6 rounded-lg text-center border-b-4 border-yellow-400 hover:translate-y-[-10px] transition-all cursor-pointer shadow-sm">
+<div class="text-4xl mb-4">🧭</div>
+<h4 class="font-headline-md text-base mb-1">Explorer</h4>
+<p class="text-xs text-on-surface-variant font-body-md">ESTP, ESFP</p>
+</div>
+<!-- Leader -->
+<div class="bg-white p-6 rounded-lg text-center border-b-4 border-red-400 hover:translate-y-[-10px] transition-all cursor-pointer shadow-sm">
+<div class="text-4xl mb-4">👑</div>
+<h4 class="font-headline-md text-base mb-1">Leader</h4>
+<p class="text-xs text-on-surface-variant font-body-md">ENTJ, ESTJ</p>
+</div>
+<!-- Thinker -->
+<div class="bg-white p-6 rounded-lg text-center border-b-4 border-blue-400 hover:translate-y-[-10px] transition-all cursor-pointer shadow-sm">
+<div class="text-4xl mb-4">🧠</div>
+<h4 class="font-headline-md text-base mb-1">Thinker</h4>
+<p class="text-xs text-on-surface-variant font-body-md">INTP, INTJ</p>
+</div>
+<!-- Dreamer -->
+<div class="bg-white p-6 rounded-lg text-center border-b-4 border-purple-400 hover:translate-y-[-10px] transition-all cursor-pointer shadow-sm">
+<div class="text-4xl mb-4">✨</div>
+<h4 class="font-headline-md text-base mb-1">Dreamer</h4>
+<p class="text-xs text-on-surface-variant font-body-md">INFP, INFJ</p>
+</div>
+<!-- Supporter -->
+<div class="bg-white p-6 rounded-lg text-center border-b-4 border-green-400 hover:translate-y-[-10px] transition-all cursor-pointer shadow-sm">
+<div class="text-4xl mb-4">🛡️</div>
+<h4 class="font-headline-md text-base mb-1">Supporter</h4>
+<p class="text-xs text-on-surface-variant font-body-md">ISFJ, ESFJ</p>
+</div>
+<!-- Creator -->
+<div class="bg-white p-6 rounded-lg text-center border-b-4 border-pink-400 hover:translate-y-[-10px] transition-all cursor-pointer shadow-sm">
+<div class="text-4xl mb-4">🎨</div>
+<h4 class="font-headline-md text-base mb-1">Creator</h4>
+<p class="text-xs text-on-surface-variant font-body-md">ISFP, ENFP</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Hobi & Komunitas -->
+<section class="py-20 px-8 max-w-7xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-12 text-center">Eksplorasi Minatmu</h2>
+<div class="flex flex-wrap justify-center gap-4 mb-12">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label-md">Olahraga</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface font-label-md hover:bg-surface-variant transition-all">Kreatif</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface font-label-md hover:bg-surface-variant transition-all">Sosial</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface font-label-md hover:bg-surface-variant transition-all">Hiburan</button>
+</div>
+<div class="flex flex-wrap justify-center gap-3">
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">⚽ Futsal</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">🏀 Basket</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold">🏸 Badminton</span>
+<span class="px-4 py-2 bg-tertiary-container text-on-tertiary-container rounded-full text-sm font-semibold">🎸 Musik</span>
+<span class="px-4 py-2 bg-tertiary-container text-on-tertiary-container rounded-full text-sm font-semibold">📸 Fotografi</span>
+<span class="px-4 py-2 bg-surface-container-highest text-on-surface rounded-full text-sm font-semibold">🤝 Volunteer</span>
+<span class="px-4 py-2 bg-surface-container-highest text-on-surface rounded-full text-sm font-semibold">🌳 Lingkungan</span>
+<span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-semibold">🎫 Konser</span>
+<span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-semibold">🍿 Movie Night</span>
+</div>
+</section>
+<!-- Event Terdekat -->
+<section class="py-20 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 mb-10 flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg">Event Terdekat</h2>
+<p class="text-on-surface-variant font-body-md">Jangan lewatkan keseruan di sekitarmu minggu ini.</p>
+</div>
+<button class="text-primary font-label-md flex items-center gap-2 hover:underline">
+                Lihat Semua <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="flex gap-8 overflow-x-auto pb-8 px-8 snap-x no-scrollbar">
+<!-- Event Card 1 -->
+<div class="min-w-[320px] bg-white rounded-lg overflow-hidden shadow-lg snap-start group">
+<div class="h-48 overflow-hidden">
+<img alt="Futsal event" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A dynamic shot of a high-end indoor futsal court with bright, cool lighting. The focus is on the action of a game in progress, with soft blurred motion. The colors are crisp, with vibrant blues and greens, maintaining a modern and energetic Gen Z sport aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsoNlpsc4lvC1t-3ewMGXaOakdO8tTcQO-ElHdNKhMyNL9CW6ppUhJdMEPs2K01bqU5Gty5kmqVEEp1_eXtj8bsi_Wg4DoPUjcc2qpxnYvg24pc47UOy3otU1f0p_r654zi6LR268niMPUAsGAy45ap2w8u4WKImVv1q_BVxqdrr04RklapBF0uaFyFI67mHK6bSWPafjknwltUTiCEybJMMI380eSFTz5tMGrpj7wC-f6oTh66_DlizJlWXj5FMheaHa_i3dE-1c">
+</div>
+<div class="p-6 space-y-4">
+<span class="text-xs font-bold text-secondary uppercase tracking-tighter">Sabtu, 14:00</span>
+<h4 class="font-headline-md text-lg">Futsal Weekend Cilandak</h4>
+<p class="text-sm text-on-surface-variant font-body-md">Main bareng santai, terbuka untuk semua level. Slot terbatas!</p>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary text-[10px] text-white flex items-center justify-center font-bold">+12</div>
+</div>
+<span class="text-primary font-bold">Rp 35rb</span>
+</div>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="min-w-[320px] bg-white rounded-lg overflow-hidden shadow-lg snap-start group">
+<div class="h-48 overflow-hidden">
+<img alt="Concert event" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An atmospheric wide shot of a music festival stage at twilight, with vibrant purple and pink stage lights illuminating a crowd of young people. The scene is filled with a sense of excitement and premium energy. The lighting is low-key with high-contrast neon glows, creating a dreamy and expressive social mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY7kizSNQJUShWwbDza2x7GFGohx3j5QkSz7WT4lvDEmPVUjSea3X99lZ73D5yhItOvdqG7kYhvQTyYQ46oqPwQmxAoPNG2VMJwLoxVDMsIQUboaEfTh9cAMgTNgstqxjNtCDi-1bZlVg-x7nckUDhSurKTpZWQMy5ltARQWGF3_Nhef1kfOaG9mrtS7VFOISQWNItDV_6M5k4z_rrv1Mj2Tiy7mNLdkRF9k4gV7z1xEXypP6PkYAg1rwhVDr6-D60eUtqIgSUtRU">
+</div>
+<div class="p-6 space-y-4">
+<span class="text-xs font-bold text-tertiary uppercase tracking-tighter">Minggu, 19:00</span>
+<h4 class="font-headline-md text-lg">Konser Akhir Pekan: Indie Pop</h4>
+<p class="text-sm text-on-surface-variant font-body-md">Kumpul bareng sesama pecinta musik indie di Senayan Park.</p>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary text-[10px] text-white flex items-center justify-center font-bold">+45</div>
+</div>
+<span class="text-tertiary font-bold">Free Entry</span>
+</div>
+</div>
+</div>
+<!-- Event Card 3 -->
+<div class="min-w-[320px] bg-white rounded-lg overflow-hidden shadow-lg snap-start group">
+<div class="h-48 overflow-hidden">
+<img alt="Volunteer event" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A bright and optimistic scene of young volunteers planting trees in a clean, modern city park. The lighting is warm and sunny, with soft shadows and a high-key airy feel. The color palette includes natural greens and earthy tones, balanced with the clean white-mode aesthetic of the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOuDNnRR4n8HJvsoAY7nlnkduVKxQsfQ_3nxHAfttdm2uQ91zOT7VrU3xN5stxRMlK96R1Q_xBq0W_D86PGIdddmSBvFGu3Poixr8nbKCGMojmEdjTgLV0ID0t1GtRq_t5k_p7U_onGJ4Z9Tn4qzvsuU9Nheyg-m9RiKi3h_OJXijZ4jYa-OH4XtyCeUOxHdvkJuabjC3iDFYa8vfC56uKkCAemUq5Jn0scrA7Yys-Uv3F3PlCjK2RGroFrnMjiQXkN5RH376bT_s">
+</div>
+<div class="p-6 space-y-4">
+<span class="text-xs font-bold text-green-600 uppercase tracking-tighter">Minggu, 07:00</span>
+<h4 class="font-headline-md text-lg">Volunteer Day: Bersih Taman</h4>
+<p class="text-sm text-on-surface-variant font-body-md">Aksi nyata untuk bumi. Kenalan sambil berkontribusi positif.</p>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300"></div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary text-[10px] text-white flex items-center justify-center font-bold">+28</div>
+</div>
+<span class="text-green-600 font-bold">Gratis</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cara Kerja -->
+<section class="py-20 px-8 max-w-5xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-20 text-center">Cara Kerja ZYGO</h2>
+<div class="relative">
+<!-- Timeline Line -->
+<div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-primary via-secondary to-tertiary opacity-20 -translate-x-1/2"></div>
+<div class="space-y-24">
+<!-- Step 1 -->
+<div class="relative flex flex-col md:flex-row items-center gap-12 group">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-primary z-10 flex items-center justify-center font-bold text-primary">1</div>
+<div class="md:w-1/2 md:text-right pl-20 md:pl-0">
+<h4 class="font-headline-md text-xl mb-2">Daftar &amp; Buat Profil</h4>
+<p class="text-on-surface-variant font-body-md">Masuk dengan mudah dan siapkan identitas unikmu di dunia digital ZYGO.</p>
+</div>
+<div class="hidden md:block md:w-1/2"></div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex flex-col md:flex-row items-center gap-12 group">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-secondary z-10 flex items-center justify-center font-bold text-secondary">2</div>
+<div class="hidden md:block md:w-1/2"></div>
+<div class="md:w-1/2 pl-20 md:pl-0">
+<h4 class="font-headline-md text-xl mb-2">Ikuti Tes MBTI Modern</h4>
+<p class="text-on-surface-variant font-body-md">Jawab pertanyaan interaktif untuk membuka kunci rahasia kepribadianmu.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex flex-col md:flex-row items-center gap-12 group">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-tertiary z-10 flex items-center justify-center font-bold text-tertiary">3</div>
+<div class="md:w-1/2 md:text-right pl-20 md:pl-0">
+<h4 class="font-headline-md text-xl mb-2">Dapatkan Rekomendasi</h4>
+<p class="text-on-surface-variant font-body-md">Algoritma kami akan mencocokkanmu dengan komunitas dan hobi yang pas.</p>
+</div>
+<div class="hidden md:block md:w-1/2"></div>
+</div>
+<!-- Step 4 -->
+<div class="relative flex flex-col md:flex-row items-center gap-12 group">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-primary-container z-10 flex items-center justify-center font-bold text-primary-container">4</div>
+<div class="hidden md:block md:w-1/2"></div>
+<div class="md:w-1/2 pl-20 md:pl-0">
+<h4 class="font-headline-md text-xl mb-2">Bergabung di Komunitas</h4>
+<p class="text-on-surface-variant font-body-md">Mulai chat, ikuti diskusi, dan buat rencana seru bersama teman baru.</p>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="relative flex flex-col md:flex-row items-center gap-12 group">
+<div class="absolute left-8 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-primary z-10 flex items-center justify-center font-bold text-white">5</div>
+<div class="md:w-1/2 md:text-right pl-20 md:pl-0">
+<h4 class="font-headline-md text-xl mb-2">Temukan Sahabat Sejati</h4>
+<p class="text-on-surface-variant font-body-md">Ubah koneksi digital menjadi pertemanan nyata yang bermakna selamanya.</p>
+</div>
+<div class="hidden md:block md:w-1/2"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="mt-20 glass-card pt-20 pb-10 px-8 border-t border-white/30 rounded-t-[40px]">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="space-y-6">
+<div class="text-3xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-pink-500 font-headline-md">ZYGO</div>
+<p class="text-on-surface-variant font-body-md">Platform sosial paling jujur untuk generasi yang haus akan koneksi autentik.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">smart_display</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-headline-md text-base mb-6">Navigasi</h5>
+<ul class="space-y-4 text-on-surface-variant font-body-md">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Tentang Kami</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Tes MBTI</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Daftar Komunitas</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Pusat Bantuan</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline-md text-base mb-6">Legal</h5>
+<ul class="space-y-4 text-on-surface-variant font-body-md">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Keamanan Data</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline-md text-base mb-6">Temukan Website&nbsp;</h5>
+<div class="space-y-4">
+<button class="w-full flex items-center gap-3 bg-on-surface text-white p-3 rounded-lg hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">robot_2</span>
+<div class="text-left">
+<p class="text-[10px] leading-none uppercase opacity-60">Get it on</p>
+<p class="font-bold text-sm">Google Chrome</p>
+</div>
+</button>
+<button class="w-full flex items-center gap-3 bg-on-surface text-white p-3 rounded-lg hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">ios</span>
+<div class="text-left">
+<p class="text-[10px] leading-none uppercase opacity-60">Download on the</p>
+<p class="font-bold text-sm">App Store</p>
+</div>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto pt-8 border-t border-slate-200 text-center text-on-surface-variant font-label-sm">
+            © 2026 ZYGO Indonesia. Dibuat dengan ✨ untuk Generasi Masa Depan.
+        </div>
+</footer>
+<!-- FAB for Quick Test -->
+<button class="fixed bottom-8 right-8 w-16 h-16 rounded-full bg-gradient-to-br from-violet-500 to-pink-500 text-white flex items-center justify-center shadow-2xl shadow-violet-500/40 hover:scale-110 active:scale-90 transition-all z-40">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</button>
+
+
+</body></html>
+
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#acedff",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#006172",
+                        "on-surface": "#1c1c13",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#57dffe",
+                        "surface-container": "#f2eede",
+                        "inverse-on-surface": "#f5f1e1",
+                        "primary-fixed-dim": "#d0bcff",
+                        "background": "#fdf9e9",
+                        "surface-bright": "#fdf9e9",
+                        "tertiary-fixed": "#ffd9e4",
+                        "inverse-primary": "#d0bcff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface": "#fdf9e9",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e6e3d3",
+                        "surface-container-high": "#ece8d9",
+                        "on-tertiary-fixed": "#3e0022",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#b10e6b",
+                        "on-primary-fixed": "#23005c",
+                        "on-background": "#1c1c13",
+                        "inverse-surface": "#323126",
+                        "primary-container": "#8455ef",
+                        "surface-tint": "#6d3bd7",
+                        "outline-variant": "#cbc3d7",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "outline": "#7b7486",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary-fixed": "#001f26",
+                        "surface-dim": "#dedacb",
+                        "on-tertiary-container": "#fffbff",
+                        "on-primary-fixed-variant": "#5516be",
+                        "tertiary-fixed-dim": "#ffb0cd",
+                        "primary": "#6b38d4",
+                        "tertiary-container": "#d23284",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#8c0053",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-low": "#f8f4e4",
+                        "secondary": "#00687a",
+                        "surface-variant": "#e6e3d3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "40px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin": "24px",
+                        "xxl": "64px",
+                        "gutter": "20px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .aurora-bg {
+            background: linear-gradient(120deg, #fdf9e9 0%, #e9ddff 30%, #ffd9e4 70%, #acedff 100%);
+            background-size: 400% 400%;
+            animation: aurora-flow 15s ease infinite;
+        }
+        @keyframes aurora-flow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #6b38d4;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="aurora-bg min-h-screen flex items-center justify-center p-6 font-body-md text-on-background">
+<!-- Main Content Wrapper -->
+<div class="flex flex-col items-center w-full max-w-6xl space-y-lg">
+<!-- Centered Logo Section -->
+<div class="flex flex-col items-center gap-md z-20">
+<img alt="ZYGO Logo" class="h-20 w-auto object-contain hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ADBb0uj7etrDEfi8mbKgAyoLjHQIYQBoPP5_IAVLlHklTGgFhJWLxJKjWl5Ceq-i6Kq6YnBBd8szqruA8nhujC7wFTlzladQTjWDNu9o0kwL7XmQRBp7qEbky9xgphWGLZ8o3k5HaG0vXUzagJXxLOuELnRAc50g3P2KFVw6SVgdRgYauZ6-DHFYWZ8w1OK9Kr3mglinV4BR9csp9p5icJbRCnt6M2cJJPO_THeeXG9CrIMhOGQfE6p4EmGWnkEaUpSdp6pThZ8tgAdPgg"/>
+<p class="font-headline-md text-headline-md text-on-surface-variant text-center max-w-lg hidden md:block">
+                Temukan koneksi yang lebih dalam melalui kepribadian.
+            </p>
+</div>
+<!-- Auth Container -->
+<main class="w-full grid grid-cols-1 md:grid-cols-2 glass-card rounded-xl overflow-hidden shadow-[0_32px_64px_-16px_rgba(109,59,215,0.2)]">
+<!-- Left Side: Illustration & Social Proof -->
+<section class="hidden md:flex flex-col justify-between p-xl bg-gradient-to-br from-primary/10 to-tertiary/10 relative overflow-hidden">
+<!-- Decorative Blobs -->
+<div class="absolute top-[-10%] left-[-10%] w-64 h-64 bg-secondary-fixed opacity-30 blur-[80px] rounded-full"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-80 h-80 bg-tertiary-fixed-dim opacity-30 blur-[100px] rounded-full"></div>
+<div class="z-10 relative">
+<div class="w-full aspect-square rounded-lg overflow-hidden border-2 border-white/40 shadow-2xl">
+<img alt="Community Vibes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCArfvcUMKv9YbqsWMOxv3yeIZno7erHWWqHjVUUCe6YyHhuS0jJ8Kc2cXVWXBm0in_FI8oq-0r4JuT1tboE2TCcoFyVn_LXpNQ3VbIZsy8ECUg7OQUbxBNtaf6Q1L7bbcxQRfuFG-eGW254yiVt5hRg0363ixtm4YFa4gSJ1fIzCJKg9iUUJdZZVzS3xQI6dpebZZQtSXHkluUDh32ZJO5JKv-9ioeckuFr_hgu5SQxDa60mXeE5WcVWHijC3SO4T_7PCfYX8XBRU"/>
+</div>
+<div class="mt-lg flex items-center gap-md">
+<div class="flex -space-x-3">
+<img alt="User 1" class="w-10 h-10 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyOuPeG27Cn2xYbDKuqntf7XY8x1amFAgMD7tytDfHYv_SDSC-sNOCXaQ_cpNhizO78Y49W8Z3EDJwY3OKnR0aK1pgtCL43aUCn4YJfqoo2_oyw8OKlMqvKZB3hT9jr0UMmuJnTRQu5CtCw4YY_MV-Fc0nFZIfW5KAU31_zqXbul4j0B_dE0G2cNExIUGFDG9imGgXqDkIZj74AbYAgAw3qoXCnAgwJJSIgFQu8jolC_HuxVZ-aMAIz47se6b_HNAho2bqDiMqyZI"/>
+<img alt="User 2" class="w-10 h-10 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiVnbRNVQTgSt78_N8fP3KzkGHEjFG0VzI3f0pG6KyWNhlMMIdtAyYlZRQKJTNPUuM3F1h7hCk9NJuvCN8PDbXf9L-1cOrZcNoBJmfGVkU2q2AoGueCTZQZPx8l083VxAXDZ1S7yTfiuuolFi_RakOw_EGbJgXeW4mXX8vqiTSV6y2arNYrM8Ve2qNVpZfRAkGJSkb6bmGoszpmsCkq-tjbkUm6j7jtfkgmwYO9Zam8UXJcOYUYYZdFYGaW8vpmKXc8Q_w-6zsSAw"/>
+<img alt="User 3" class="w-10 h-10 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2NPuwPLkAHn6REwQz6MNit9xuTWPWgF09j_dekjr1He-JN2YqUt5Gv1rMWVlytc-zcj4klbsM0-GpMJkWYbmoeGNpqodMooGmbsxFECyXmBEfrii_ZQpyZdobapHf52GYi1A2vlBrvXtGM_YXFSuB9cpZalnJePC9VZEkLQ-TtwYt7r-N3LD3k4YyN_FV3BIPljaySjPSFrsM5DyUR6uo9zVXwdqyi5DPnk2OIQ-YVMcLInh9CBaZ2J8KfLQ9_83e2iLqxHfkcC0"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">+2.4k ZYGOers baru bergabung hari ini</span>
+</div>
+</div>
+</section>
+<!-- Right Side: Auth Forms -->
+<section class="p-lg md:p-xl flex flex-col justify-center bg-white/40">
+<!-- Tabs Toggle -->
+<div class="flex p-xs bg-surface-container-high rounded-full w-full max-w-[320px] mb-xl mx-auto md:mx-0">
+<button class="flex-1 px-lg py-sm rounded-full font-label-md text-label-md bg-white text-primary shadow-sm transition-all duration-300" id="toggle-login">
+                        Masuk
+                    </button>
+<button class="flex-1 px-lg py-sm rounded-full font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300" id="toggle-register">
+                        Daftar
+                    </button>
+</div>
+<!-- Login Form -->
+<div class="block transition-all duration-500" id="login-section">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-xs">Selamat Datang Kembali!</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Silakan masukkan detail akun Anda untuk melanjutkan.</p>
+<form class="space-y-md">
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface ml-xs">Email</label>
+<input class="w-full px-md py-md rounded-lg bg-white/80 border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-outline" placeholder="nama@email.com" type="email"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface ml-xs">Kata Sandi</label>
+<input class="w-full px-md py-md rounded-lg bg-white/80 border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all placeholder:text-outline" placeholder="••••••••" type="password"/>
+</div>
+<div class="flex justify-end">
+<a class="font-label-sm text-label-sm text-primary hover:underline" href="#">Lupa kata sandi?</a>
+</div>
+<button class="w-full py-md rounded-lg bg-gradient-to-r from-primary to-tertiary text-white font-label-md text-label-md shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all">
+                            Masuk Sekarang
+                        </button>
+</form>
+<div class="relative my-xl">
+<div class="absolute inset-0 flex items-center"><span class="w-full border-t border-outline-variant"></span></div>
+<div class="relative flex justify-center text-label-sm"><span class="px-md bg-transparent text-outline font-medium">Atau masuk dengan</span></div>
+</div>
+<button class="w-full py-md rounded-lg bg-white border border-outline-variant flex items-center justify-center gap-md font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-all">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 12-4.53z" fill="#EA4335"></path>
+</svg>
+                        Lanjutkan dengan Google
+                    </button>
+</div>
+<!-- Prominent Registration Form -->
+<div class="hidden transition-all duration-500" id="register-section">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-xs">Mulai Petualanganmu</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Lengkapi profil Anda untuk menemukan koneksi terbaik.</p>
+<div class="max-h-[500px] overflow-y-auto pr-sm custom-scrollbar space-y-lg">
+<form class="space-y-md pt-xs">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface ml-xs">Nama Lengkap</label>
+<input class="w-full px-md py-md rounded-lg bg-white/80 border border-outline-variant outline-none focus:border-primary transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface ml-xs">Kota</label>
+<input class="w-full px-md py-md rounded-lg bg-white/80 border border-outline-variant outline-none focus:border-primary transition-all" placeholder="Jakarta" type="text"/>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface ml-xs">Email</label>
+<input class="w-full px-md py-md rounded-lg bg-white/80 border border-outline-variant outline-none focus:border-primary transition-all" placeholder="nama@email.com" type="email"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface ml-xs">Kata Sandi</label>
+<input class="w-full px-md py-md rounded-lg bg-white/80 border border-outline-variant outline-none focus:border-primary transition-all" placeholder="Min. 8 karakter" type="password"/>
+</div>
+<!-- Dedicated Hobbies Selection Area -->
+<div class="space-y-md p-md bg-primary/5 rounded-lg border border-primary/10">
+<div class="flex justify-between items-center">
+<h3 class="font-label-md text-label-md text-primary">Personalisasi Hobi</h3>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-sm py-1 rounded-full">Pilih 5 Hobi</span>
+</div>
+<div class="grid grid-cols-3 gap-sm">
+<button class="flex flex-col items-center justify-center p-md rounded-lg border border-outline-variant bg-white/80 hover:border-primary hover:bg-primary-fixed transition-all group" type="button">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-xs" data-icon="sports_soccer">sports_soccer</span>
+<span class="font-label-sm text-[11px] font-semibold">Olahraga</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md rounded-lg border border-outline-variant bg-white/80 hover:border-primary hover:bg-primary-fixed transition-all group" type="button">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-xs" data-icon="music_note">music_note</span>
+<span class="font-label-sm text-[11px] font-semibold">Musik</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md rounded-lg border border-outline-variant bg-white/80 hover:border-primary hover:bg-primary-fixed transition-all group" type="button">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-xs" data-icon="palette">palette</span>
+<span class="font-label-sm text-[11px] font-semibold">Seni</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md rounded-lg border border-outline-variant bg-white/80 hover:border-primary hover:bg-primary-fixed transition-all group" type="button">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-xs" data-icon="groups">groups</span>
+<span class="font-label-sm text-[11px] font-semibold">Sosial</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md rounded-lg border border-outline-variant bg-white/80 hover:border-primary hover:bg-primary-fixed transition-all group" type="button">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-xs" data-icon="restaurant">restaurant</span>
+<span class="font-label-sm text-[11px] font-semibold">Kuliner</span>
+</button>
+<button class="flex flex-col items-center justify-center p-md rounded-lg border border-outline-variant bg-white/80 hover:border-primary hover:bg-primary-fixed transition-all group" type="button">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary mb-xs" data-icon="flight">flight</span>
+<span class="font-label-sm text-[11px] font-semibold">Travel</span>
+</button>
+</div>
+</div>
+<button class="w-full py-md rounded-lg bg-gradient-to-r from-primary to-tertiary text-white font-label-md text-label-md shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all">
+                                Daftar Sekarang
+                            </button>
+</form>
+</div>
+</div>
+<p class="mt-lg text-center font-label-sm text-label-sm text-on-surface-variant">
+                    Dengan melanjutkan, Anda menyetujui <a class="text-primary font-bold hover:underline" href="#">Ketentuan Layanan</a> &amp; <a class="text-primary font-bold hover:underline" href="#">Kebijakan Privasi</a> kami.
+                </p>
+</section>
+</main>
+</div>
+<!-- Contextual FAB for Support -->
+<button class="fixed bottom-margin right-margin w-14 h-14 rounded-full bg-gradient-to-br from-primary to-tertiary text-white shadow-[0_12px_24px_rgba(109,59,215,0.4)] flex items-center justify-center hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="help_outline">help_outline</span>
+</button>
+<script>
+        const loginToggle = document.getElementById('toggle-login');
+        const registerToggle = document.getElementById('toggle-register');
+        const loginSection = document.getElementById('login-section');
+        const registerSection = document.getElementById('register-section');
+
+        loginToggle.addEventListener('click', () => {
+            loginSection.classList.remove('hidden');
+            registerSection.classList.add('hidden');
+            loginToggle.classList.add('bg-white', 'text-primary', 'shadow-sm');
+            loginToggle.classList.remove('text-on-surface-variant');
+            registerToggle.classList.remove('bg-white', 'text-primary', 'shadow-sm');
+            registerToggle.classList.add('text-on-surface-variant');
+        });
+
+        registerToggle.addEventListener('click', () => {
+            registerSection.classList.remove('hidden');
+            loginSection.classList.add('hidden');
+            registerToggle.classList.add('bg-white', 'text-primary', 'shadow-sm');
+            registerToggle.classList.remove('text-on-surface-variant');
+            loginToggle.classList.remove('bg-white', 'text-primary', 'shadow-sm');
+            loginToggle.classList.add('text-on-surface-variant');
+        });
+    </script>
+</body></html>
+
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background: radial-gradient(circle at top left, #e9ddff 0%, #fdf9e9 40%, #ffffff 100%);
+            min-height: 100vh;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(107, 56, 212, 0.15);
+            transform: translateY(-2px);
+        }
+        /* Custom scrollbar for horizontal lists */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#acedff",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#006172",
+                        "on-surface": "#1c1c13",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#57dffe",
+                        "surface-container": "#f2eede",
+                        "inverse-on-surface": "#f5f1e1",
+                        "primary-fixed-dim": "#d0bcff",
+                        "background": "#fdf9e9",
+                        "surface-bright": "#fdf9e9",
+                        "tertiary-fixed": "#ffd9e4",
+                        "inverse-primary": "#d0bcff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface": "#fdf9e9",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e6e3d3",
+                        "surface-container-high": "#ece8d9",
+                        "on-tertiary-fixed": "#3e0022",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#b10e6b",
+                        "on-primary-fixed": "#23005c",
+                        "on-background": "#1c1c13",
+                        "inverse-surface": "#323126",
+                        "primary-container": "#8455ef",
+                        "surface-tint": "#6d3bd7",
+                        "outline-variant": "#cbc3d7",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "outline": "#7b7486",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary-fixed": "#001f26",
+                        "surface-dim": "#dedacb",
+                        "on-tertiary-container": "#fffbff",
+                        "on-primary-fixed-variant": "#5516be",
+                        "tertiary-fixed-dim": "#ffb0cd",
+                        "primary": "#6b38d4",
+                        "tertiary-container": "#d23284",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#8c0053",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-low": "#f8f4e4",
+                        "secondary": "#00687a",
+                        "surface-variant": "#e6e3d3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "40px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin": "24px",
+                        "xxl": "64px",
+                        "gutter": "20px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="text-on-background font-body-md overflow-x-hidden">
+<!-- Floating Background Orbs -->
+<div class="fixed top-[-10%] left-[-5%] w-[40%] h-[40%] bg-primary-fixed rounded-full blur-[120px] opacity-30 -z-10"></div>
+<div class="fixed bottom-[10%] right-[-5%] w-[35%] h-[35%] bg-secondary-fixed rounded-full blur-[120px] opacity-30 -z-10"></div>
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-64 rounded-r-3xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl border-r border-white/30 shadow-2xl shadow-violet-500/10 flex flex-col gap-4 p-6 overflow-y-auto z-40">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 bg-gradient-to-br from-violet-600 to-pink-500 rounded-xl flex items-center justify-center shadow-lg shadow-violet-500/30">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: &quot;FILL&quot; 1;">bolt</span>
+</div>
+<span class="text-xl font-bold text-violet-600 tracking-tighter">ZYGO</span>
+</div>
+<div class="flex flex-col gap-6 mb-8">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="User" class="w-12 h-12 rounded-full border-2 border-primary-container p-0.5" data-alt="A professional close-up portrait of a young creative professional with a friendly smile, captured in high-key studio lighting with soft pastel violet and pink background accents. The style is modern, minimalist, and premium, echoing a youthful and energetic social platform aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnidsBnlCfCJcvCrsBDcsGeNMpCYhhpW1RonAl78n6DzLeqXGGuCcp8_YyfLCrlih-sbMhRsHLJ4S1ulNo_vly66dPZbMmLKmDbP-kr0WW07Guw00Xjs2UY7C0Zt2RAAl26368YjQYJHdlG8w2gosLzPLgniAKSXorVxD9WO7dt3yqmCe1AuJ_7n8wUgDlluJA5yqNsSu7q6pfsOdfIUb3dHNhWYXv3UPzPui_APTxmyfWi9hmgEiVWT6bTjMHNkZ3DQ9tLF36iYE">
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-[16px] text-on-surface">Halo, ZYGOers!</span>
+<span class="text-label-sm text-outline">Premium Member</span>
+</div>
+</div>
+</div>
+<nav class="flex flex-col gap-2 flex-1">
+<a class="flex items-center gap-4 px-4 py-3 bg-gradient-to-r from-violet-500/20 to-pink-500/20 text-violet-700 font-bold rounded-full transition-all duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-base">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-500 hover:bg-slate-100/50 rounded-full hover:translate-x-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-base">Profil</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-500 hover:bg-slate-100/50 rounded-full hover:translate-x-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-['Plus_Jakarta_Sans'] text-base">Pesan</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-500 hover:bg-slate-100/50 rounded-full hover:translate-x-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-base">Teman</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-500 hover:bg-slate-100/50 rounded-full hover:translate-x-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-base">Pengaturan</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-500 hover:bg-slate-100/50 rounded-full hover:translate-x-2 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-['Plus_Jakarta_Sans'] text-base">Bantuan</span>
+</a>
+</nav>
+<button class="mt-auto bg-gradient-to-r from-violet-600 to-pink-500 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-violet-500/20 hover:scale-[1.02] transition-transform">
+                Upgrade Pro
+            </button>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-64 p-margin lg:p-xxl">
+<!-- Header Section -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-xxl">
+<div class="max-w-2xl">
+<h1 class="font-headline-xl text-on-surface mb-2">Halo, Dear! 👋</h1>
+<p class="font-body-lg text-on-surface-variant">Siap cari circle baru hari ini? Kami telah menyiapkan beberapa rekomendasi yang pas buat kamu.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-3 bg-white rounded-full shadow-sm border border-outline-variant text-primary glow-hover">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-3 bg-white rounded-full shadow-sm border border-outline-variant text-primary glow-hover">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-margin">
+<!-- Personality Result Card -->
+<section class="lg:col-span-4 h-full">
+<div class="glass-card rounded-xl p-8 h-full flex flex-col items-center text-center relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-violet-200 text-6xl opacity-40">psychology</span>
+</div>
+<div class="mb-6 relative z-10">
+<div class="w-32 h-32 bg-gradient-to-tr from-violet-100 to-pink-100 rounded-full flex items-center justify-center p-4">
+<img alt="MBTI Character" class="w-full h-full" data-alt="A highly detailed and creative 3D character illustration representing 'The Dreamer' personality type. The character is stylized with soft, rounded forms, glowing elements, and a dreamy color palette of iridescent lavenders and soft cyans. The overall mood is whimsical, thoughtful, and high-tech, perfect for a modern social app interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtC2f1Is2l9QGOgtvbGOxJwM0c6t90zPm0lOqFwlg_HBka8ARyQzLBoeHkAEPXUuFhDQimeT5gSjXT7-uVTXlmTA5n90T0Kxct8zuICWDIv4ZHD_am56BbbI46nalTvCQR2QRkvfdb-71WRqPkJJBg20y4KcsHx1XjP7RJnERnGelUQQDt76qAvIMlChyS4dx5uz3ZuNNg4AOGSqOhdE5wdPBPLxdi2MjuhO-Lv7A6NPCmOjA7GYTKJwDeAFzoXMhluqq1gU22KSs">
+</div>
+</div>
+<h2 class="font-headline-lg text-primary mb-2">The Dreamer</h2>
+<p class="text-label-md bg-primary-fixed text-on-primary-fixed-variant px-4 py-1 rounded-full mb-6">INFP-A</p>
+<p class="font-body-md text-on-surface-variant mb-8 leading-relaxed">
+                            "Melihat dunia lewat kacamata penuh warna. Kamu menghargai keaslian dan koneksi mendalam."
+                        </p>
+<div class="grid grid-cols-2 gap-3 w-full">
+<div class="bg-white/50 p-3 rounded-lg border border-white/40">
+<span class="text-label-sm text-outline block mb-1">Empati</span>
+<div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container w-[90%]"></div>
+</div>
+</div>
+<div class="bg-white/50 p-3 rounded-lg border border-white/40">
+<span class="text-label-sm text-outline block mb-1">Kreatif</span>
+<div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Rekomendasi Teman Section -->
+<section class="lg:col-span-8 overflow-hidden">
+<div class="flex items-center justify-between mb-lg">
+<h3 class="font-headline-md text-on-surface">Rekomendasi Teman</h3>
+<a class="text-primary font-label-md flex items-center gap-1 hover:underline" href="#">
+                            Lihat Semua <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</a>
+</div>
+<div class="flex gap-lg overflow-x-auto pb-6 -mx-4 px-4 snap-x no-scrollbar">
+<!-- Friend Card 1 -->
+<div class="snap-start min-w-[240px] glass-card p-6 rounded-xl flex flex-col items-center text-center group glow-hover transition-all border-b-4 border-b-violet-500">
+<div class="relative mb-4">
+<img alt="Sarah" class="w-20 h-20 rounded-full object-cover border-4 border-white shadow-md" data-alt="A high-quality lifestyle portrait of a young woman with a vibrant personality, smiling warmly. The photo is taken in a sun-drenched outdoor cafe with soft bokeh, using a light and airy color palette consistent with a premium social experience. The lighting is warm and natural." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCDuArekQXMGV44f2GUzP4chcfOwc58apmRaHdroVGxAf-zSxRnzvr8rdD_EAmDQwQo1LhRKI0mR7zY3r2a7w_vVxgAS4a3EJSTWKRTYAPC1ZCOgs0SE7v2wi9nS5oA_p-a72oRBA32tB14BRBCGUdKX6iH1FckS4mTGTrLEasfXOzoBiyFGbvLriISc-vz6qR6U7JDHh2vWtVyhs0u3qhS0r6DtIqoQ7Zgo8U9SG-lAZvlBzIQ0wVZ_ifztA5dXOyHGkGPx-JLzM">
+<div class="absolute -top-1 -right-1 bg-gradient-to-br from-violet-500 to-pink-500 text-white text-[10px] font-bold px-2 py-1 rounded-full">98%</div>
+</div>
+<h4 class="font-headline-md text-[18px] mb-1">Sarah Monica</h4>
+<p class="text-label-sm text-outline mb-4">ENFP • Penulis</p>
+<div class="flex gap-2 mb-6">
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">music_note</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">movie</span>
+</span>
+</div>
+<button class="w-full py-2 bg-primary text-white font-label-md rounded-full hover:bg-primary-container transition-colors">
+                                Sapa Sarah
+                            </button>
+</div>
+<!-- Friend Card 2 -->
+<div class="snap-start min-w-[240px] glass-card p-6 rounded-xl flex flex-col items-center text-center group glow-hover transition-all border-b-4 border-b-secondary">
+<div class="relative mb-4">
+<img alt="Kevin" class="w-20 h-20 rounded-full object-cover border-4 border-white shadow-md" data-alt="A professional and friendly portrait of a young man with glasses, looking directly at the camera with a confident expression. The background is a minimalist modern interior with soft blue and grey tones. High-end photography style with crisp focus and natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHLFM5H25JCeQXsiTiUp0o8Gp7ObWosNYxWBreBMMNaJpuiCAjpxKUpvcrINTYAvZ9yk9WCi7zNR_u3MkMyPkHOxkDbYOyMnM9gqdra7vp8O7KuE5J3XQ24xpxvOiu2JeFyXD5-6T_-ejqseQwPu3X4h2ZHGuTMFpq1yMzqvWTeCnV3y7U2Nl0_rLuQWVswohCgnTnP5hgGolLq_0OXjNfy4F3NtY0FPwm-Vs-hc1itcdbriSlX96MsnM2JAay-tKgqOCjJ9L41Gc">
+<div class="absolute -top-1 -right-1 bg-gradient-to-br from-cyan-500 to-blue-500 text-white text-[10px] font-bold px-2 py-1 rounded-full">92%</div>
+</div>
+<h4 class="font-headline-md text-[18px] mb-1">Kevin Ardi</h4>
+<p class="text-label-sm text-outline mb-4">INTJ • Developer</p>
+<div class="flex gap-2 mb-6">
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">code</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">sports_esports</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</span>
+</div>
+<button class="w-full py-2 bg-secondary text-white font-label-md rounded-full hover:bg-on-secondary-fixed-variant transition-colors">
+                                Sapa Kevin
+                            </button>
+</div>
+<!-- Friend Card 3 -->
+<div class="snap-start min-w-[240px] glass-card p-6 rounded-xl flex flex-col items-center text-center group glow-hover transition-all border-b-4 border-b-tertiary">
+<div class="relative mb-4">
+<img alt="Laras" class="w-20 h-20 rounded-full object-cover border-4 border-white shadow-md" data-alt="A candid and artistic portrait of a stylish young individual in an urban setting. The lighting is dramatic but soft, with hints of sunset orange and purple. The aesthetic is contemporary and edgy yet premium, reflecting a creative and social lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRR-p033JUg4T04hEzNPUS0l6FUpVNzvt-Sr0hhBj-vuLp80auu1GayC_4PdIeDID9WYeKhHsX52chwEg3WFp2QrgDF77hJ2sv20jDRpQZDlIDQ3RGl-JoNxssk5CQoQMkgRUlwZFIMgAUhnZrDYUF2hTM9W0nVtStBnDZt1pRO97-nAa0271q5ROh1tfyq9XkKSLZNcJ0AJ5HjM0EgDMBQ8sh4rsipfhNn4zWUn1YPmacmhEWGW8ET14qPXT1U4Sh8PZcOHCXhgg">
+<div class="absolute -top-1 -right-1 bg-gradient-to-br from-pink-500 to-red-500 text-white text-[10px] font-bold px-2 py-1 rounded-full">87%</div>
+</div>
+<h4 class="font-headline-md text-[18px] mb-1">Larasati</h4>
+<p class="text-label-sm text-outline mb-4">INFJ • Designer</p>
+<div class="flex gap-2 mb-6">
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">camera</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">brush</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">coffee</span>
+</span>
+</div>
+<button class="w-full py-2 bg-tertiary text-white font-label-md rounded-full hover:bg-on-tertiary-fixed-variant transition-colors">
+                                Sapa Laras
+                            </button>
+</div>
+<!-- Friend Card 4 (New) -->
+<div class="snap-start min-w-[240px] glass-card p-6 rounded-xl flex flex-col items-center text-center group glow-hover transition-all border-b-4 border-b-primary-container">
+<div class="relative mb-4">
+<img alt="Dimas" class="w-20 h-20 rounded-full object-cover border-4 border-white shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE9Zd88FlAaSAj7cOJMQJiLu08v_KPTv4L_s_HQq0hVenMefw0bSue1HLGbsTk3SHqQsOkicIvEY1eU55rHb3mXoEsDn_HMOxHHe58N9ZeW2aIrzoMH2YOqatw8uu2eKKhk6IQuqGh9NntUDA9z5l7oCnURls93tQAXGHadGyAtZJqHTuTW6F0dPFg2eA_xh56ht9dzxGYCf_aEPcoM1CsdbcI1s2xabMWWVmx9RSOL1X6D5i7k-jwW2811OfgFo2SZFuT6qvNu8I">
+<div class="absolute -top-1 -right-1 bg-gradient-to-br from-blue-500 to-indigo-500 text-white text-[10px] font-bold px-2 py-1 rounded-full">84%</div>
+</div>
+<h4 class="font-headline-md text-[18px] mb-1">Dimas Seto</h4>
+<p class="text-label-sm text-outline mb-4">ENFJ • Arsitek</p>
+<div class="flex gap-2 mb-6">
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">architecture</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">travel_explore</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">fitness_center</span>
+</span>
+</div>
+<button class="w-full py-2 bg-primary-container text-white font-label-md rounded-full hover:bg-primary transition-colors">
+                                Sapa Dimas
+                            </button>
+</div>
+<!-- Friend Card 5 (New) -->
+<div class="snap-start min-w-[240px] glass-card p-6 rounded-xl flex flex-col items-center text-center group glow-hover transition-all border-b-4 border-b-tertiary-container">
+<div class="relative mb-4">
+<img alt="Maya" class="w-20 h-20 rounded-full object-cover border-4 border-white shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-xEc_tuxnqUayeduZ2_tvFzmYhMmbmCBWKaBXmfAu7twgliDM3b3NDk6xLr6iKCOCrEWC017fIwWMAsfmgGHj7oX1-NVThdEGFuOvosMf-VFRAG9_vEBZBHVY8a-9GqBJkfB_QL93Vgv6uie2G-r5Pew1uyfSjkiFYe26X1AOCVeA3leNH46yLBND5FcLe3K8TrZFdvXYrbXy-ghaeuIbQrKe7MTPTaWMsWH8fM-rhgoR4jSVOBEvVD2H38VsZQSpdF6SeGSig_o">
+<div class="absolute -top-1 -right-1 bg-gradient-to-br from-pink-400 to-orange-400 text-white text-[10px] font-bold px-2 py-1 rounded-full">79%</div>
+</div>
+<h4 class="font-headline-md text-[18px] mb-1">Maya Putri</h4>
+<p class="text-label-sm text-outline mb-4">ISFP • Chef</p>
+<div class="flex gap-2 mb-6">
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">volunteer_activism</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">pets</span>
+</span>
+</div>
+<button class="w-full py-2 bg-tertiary-container text-white font-label-md rounded-full hover:bg-tertiary transition-colors">
+                                Sapa Maya
+                            </button>
+</div>
+</div>
+</section>
+<!-- Activity Grid -->
+<section class="lg:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-margin">
+<!-- Grup Aktif -->
+<div class="bg-white/40 p-lg rounded-xl border border-white/60">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-md text-on-surface">Grup Aktif</h3>
+<span class="material-symbols-outlined text-outline">more_horiz</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 bg-white/60 rounded-xl hover:bg-white transition-all group">
+<div class="w-12 h-12 bg-pink-100 text-pink-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">sports_soccer</span>
+</div>
+<div class="flex-1">
+<h5 class="font-label-md">Futsal Senayan</h5>
+<p class="text-label-sm text-outline">12 Member Aktif</p>
+</div>
+<button class="px-4 py-1.5 text-label-sm font-bold text-pink-600 border border-pink-200 rounded-full group-hover:bg-pink-600 group-hover:text-white transition-all">
+                                    Masuk
+                                </button>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white/60 rounded-xl hover:bg-white transition-all group">
+<div class="w-12 h-12 bg-violet-100 text-violet-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">headphones</span>
+</div>
+<div class="flex-1">
+<h5 class="font-label-md">Indie Music Lovers</h5>
+<p class="text-label-sm text-outline">45 Member Aktif</p>
+</div>
+<button class="px-4 py-1.5 text-label-sm font-bold text-violet-600 border border-violet-200 rounded-full group-hover:bg-violet-600 group-hover:text-white transition-all">
+                                    Masuk
+                                </button>
+</div>
+</div>
+</div>
+<!-- Event Dekat -->
+<div class="bg-white/40 p-lg rounded-xl border border-white/60">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-md text-on-surface">Event Terdekat</h3>
+<span class="material-symbols-outlined text-outline">event</span>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4 p-4 bg-white/60 rounded-xl hover:bg-white transition-all">
+<div class="flex flex-col items-center justify-center bg-primary-fixed text-primary px-3 rounded-lg min-w-[60px]">
+<span class="font-bold text-lg">24</span>
+<span class="text-[10px] uppercase font-bold">Okt</span>
+</div>
+<div class="flex-1">
+<h5 class="font-label-md">Joyland Festival 2024</h5>
+<p class="text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span> GBK, Jakarta
+                                    </p>
+</div>
+<button class="self-center bg-primary-container text-white px-4 py-1.5 rounded-full text-label-sm font-bold hover:shadow-lg hover:shadow-primary/30 transition-shadow">
+                                    Join
+                                </button>
+</div>
+<div class="flex gap-4 p-4 bg-white/60 rounded-xl hover:bg-white transition-all">
+<div class="flex flex-col items-center justify-center bg-tertiary-fixed text-tertiary px-3 rounded-lg min-w-[60px]">
+<span class="font-bold text-lg">12</span>
+<span class="text-[10px] uppercase font-bold">Nov</span>
+</div>
+<div class="flex-1">
+<h5 class="font-label-md">Art Jakarta</h5>
+<p class="text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span> JIEXPO, Jakarta
+                                    </p>
+</div>
+<button class="self-center bg-tertiary-container text-white px-4 py-1.5 rounded-full text-label-sm font-bold hover:shadow-lg hover:shadow-tertiary/30 transition-shadow">
+                                    Join
+                                </button>
+</div>
+</div>
+</div>
+<!-- Trending Circles (New Column) -->
+<div class="bg-white/40 p-lg rounded-xl border border-white/60">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-md text-on-surface">Trending Circle</h3>
+<span class="material-symbols-outlined text-outline">trending_up</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 bg-white/60 rounded-xl hover:bg-white transition-all group">
+<div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">brush</span>
+</div>
+<div class="flex-1">
+<h5 class="font-label-md">Seni Digital JK</h5>
+<p class="text-label-sm text-outline">89 Member Baru</p>
+</div>
+<button class="px-4 py-1.5 text-label-sm font-bold text-blue-600 border border-blue-200 rounded-full group-hover:bg-blue-600 group-hover:text-white transition-all">
+                                    Pantau
+                                </button>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white/60 rounded-xl hover:bg-white transition-all group">
+<div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">restaurant</span>
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<div class="flex-1">
+<h5 class="font-label-md">Coffee &amp; Critique</h5>
+<p class="text-label-sm text-outline">120 Member Baru</p>
+</div>
+<button class="px-4 py-1.5 text-label-sm font-bold text-orange-600 border border-orange-200 rounded-full group-hover:bg-orange-600 group-hover:text-white transition-all">
+                                    Pantau
+                                </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+<!-- Mobile Bottom NavBar (Visible only on mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-end px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-950/80 backdrop-blur-lg border-t border-white/20 shadow-[0_-10px_40px_rgba(139,92,246,0.15)] z-50">
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-500 to-pink-500 text-white rounded-full p-3 mb-4 shadow-lg shadow-violet-500/40 transform hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Jelajahi</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">MBTI</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">event</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Event</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-2 hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Profil</span>
+</a>
+</nav>
+<!-- FAB -->
+<div class="fixed bottom-24 right-8 z-40 hidden md:block">
+<button class="w-16 h-16 rounded-full bg-gradient-to-br from-violet-600 to-pink-500 text-white flex items-center justify-center shadow-2xl shadow-violet-500/40 hover:rotate-90 transition-transform duration-500 group">
+<span class="material-symbols-outlined text-3xl">add</span>
+<div class="absolute right-20 bg-white px-4 py-2 rounded-xl text-primary font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                Cari Circle Baru
+            </div>
+</button>
+</div>
+
+
+</body></html>
